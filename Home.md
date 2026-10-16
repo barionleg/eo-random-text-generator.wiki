@@ -1,5 +1,6 @@
 [Welcome to the eo-random-text-generator wiki!](https://github.com/barionleg/eo-random-text-generator/wiki/Home/)
 
+lokalt: G:\Clones_github\eo-random-text-generator
 
 https://barionleg.github.io/eo-random-text-generator/index.html
 
